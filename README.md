@@ -1,8 +1,6 @@
-# Harshitha K · Web programming lab
+# Harshitha K · Web programming assignment
 
-1. Open index.html and bio.html for the résumé and printable bio-data.
-2. Open register.html for the workshop registration demo. jQuery posts to api/register.php, which validates the fields and returns JSON for a printable slip. No database is used.
+- [Résumé](https://harshitha-web-lab.vercel.app/) with education, technical skills, projects and a downloadable PDF.
+- [Bio-data](https://harshitha-web-lab.vercel.app/bio.html) with personal and academic details and a print button.
 
-Run locally with PHP 8 from the repository root using `php -S localhost:8000` and visit http://localhost:8000/. Opening the HTML directly will not run PHP.
-
-Vercel uses the community vercel-php runtime configured in vercel.json. jQuery 3.7.1 is bundled locally under the MIT license.
+Open index.html in a browser to run locally. The website uses HTML, CSS, JavaScript and jQuery 3.7.1 (MIT license).

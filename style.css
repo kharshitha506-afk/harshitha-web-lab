@@ -24,7 +24,7 @@ small{font-size:12px;font-weight:700;letter-spacing:.13em;text-transform:upperca
 .actions{margin-top:28px;flex-wrap:wrap}
 button,.button{display:inline-block;border:0;border-radius:30px;background:var(--ink);color:white;padding:14px 24px;font:600 15px/1.5 "Segoe UI",Arial;cursor:pointer}
 button:hover,.button:hover{background:var(--accent);color:white}
-.grid,.fields{display:grid;grid-template-columns:1fr 1fr;gap:7%}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:7%}
 .grid,.projects{padding:42px 0}
 h2{font-size:38px;letter-spacing:-.045em;margin-bottom:24px}
 h2:before{content:"✳";color:#e86441;font:26px Arial;margin-right:12px;vertical-align:3px}
@@ -43,14 +43,6 @@ footer{margin-top:60px;padding:25px 0;font-size:14px}
 dl div{display:grid;grid-template-columns:32% 1fr;gap:12px}
 dt{color:#745c57}
 dd{margin:0;overflow-wrap:anywhere;font-weight:600}
-form,#receipt{margin-top:36px;max-width:880px}
-.fields{gap:22px 36px}
-label{font-weight:600}
-input,select{display:block;width:100%;margin-top:6px;border-radius:9px;background:#fffefa;border:1px solid #b49f93;color:inherit;font:400 16px "Segoe UI",Arial;padding:13px}
-[role=alert]{color:#a52211;margin:24px 0}
-#receipt{outline:none}
-#receipt h2{margin-top:14px}
-.edit{background:none;color:var(--ink);border:1px solid}
 @media(max-width:760px){
 body{width:90%}
 header{height:72px}
@@ -61,7 +53,7 @@ nav a,footer{font-size:13px}
 .hero,.intro,.grid,.projects{padding:32px 0}
 .hero img{width:min(85%,350px);margin:20px auto 0}
 h1{font-size:13.8vw}
-.grid,.fields{grid-template-columns:minmax(0,1fr);gap:28px}
+.grid{grid-template-columns:minmax(0,1fr);gap:28px}
 .actions,footer{gap:15px;font-size:14px}
 button,.button{font-size:14px;padding:12px 17px}
 h2{font-size:33px}
