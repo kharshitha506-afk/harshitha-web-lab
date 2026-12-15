@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 325">
+<defs>
+<path id="star" d="M0 -17 Q2 -2 13 0 Q2 2 0 17 Q-2 2 -13 0 Q-2 -2 0 -17" fill="#ed6845"/>
+<g id="flower" fill="#fa8256"><path d="M-5 -6C-30 -43 8 -46 5 -10C22 -44 48 -21 13 -3C50 -10 43 23 10 7C37 39 1 46 1 12C-12 48 -43 27 -11 5C-47 17 -51 -17 -11 -4C-47 -24 -20 -42 -5 -6Z"/><circle r="8" fill="#ffc651"/></g>
+</defs>
+<ellipse cx="231" cy="286" rx="206" ry="15" fill="#eddacb"/>
+<g stroke="#442332" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<use href="#star" x="83" y="81"/><use href="#star" transform="translate(264 45) scale(.7)"/><use href="#star" x="421" y="153"/>
+<path d="M358 203Q374 105 317 78M356 193Q355 116 392 55M353 189Q338 142 295 124" fill="none"/>
+<path fill="#789267" d="M358 164Q360 115 410 109Q390 157 358 164M361 133Q350 100 370 82Q376 119 361 133M345 169Q320 146 305 160Q323 180 345 169"/>
+<use href="#flower" transform="translate(312 69) rotate(-18) scale(1.1)"/><use href="#flower" transform="translate(391 53) scale(.83)"/><use href="#flower" transform="translate(291 121) scale(.65)"/>
+<path fill="#fbb957" d="M335 174H381L377 204C421 239 397 281 385 282H329Q298 235 338 204Z"/>
+<path d="M335 182H380M323 224L391 244M319 238L389 258M324 254L386 272" fill="none"/>
+<path fill="#41212f" d="M78 255L228 244L355 271V279L295 296H88Z"/>
+<path fill="#ffd6b7" d="M90 247L262 244L355 271L292 288L88 280Z"/>
+<path fill="#562d39" d="M53 103Q50 92 63 91L234 107Q244 108 247 120L287 286L95 274Z"/>
+<path fill="#f77d59" d="M47 110Q43 96 57 97L229 113Q236 114 239 125L279 286L91 277Z"/>
+<path d="M91 277L279 286L289 295L93 286Z" fill="#ffb18e"/>
+<g transform="translate(157 189) skewX(14) rotate(5)"><circle r="30" fill="#fff2de"/><path d="M-10 -8L-20 0L-10 8M10 -8L20 0L10 8M4 -14L-4 14" stroke-width="4" fill="none"/></g>
+<path d="M44 224C-7 204 6 270 48 261L47 250C19 256 14 220 43 236Z" fill="#fef0d6"/>
+<path d="M35 217Q36 281 50 287Q77 297 102 284Q115 262 115 217Z" fill="#fff4dc"/>
+<ellipse cx="75" cy="217" rx="40" ry="8" fill="#633e37"/>
+<path d="M76 271C30 246 68 231 76 248C91 229 114 254 76 271" fill="#f77450"/>
+<path d="M59 198C31 182 78 175 52 153M77 196C60 184 89 177 76 166" fill="none"/>
+</g></svg>
